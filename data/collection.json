@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06T13:04:02.295Z",
+  "syncedAt": "2026-12-07T14:54:50.348Z",
   "records": [
     {
       "instanceId": 2154457300,
@@ -527,13 +527,13 @@
     {
       "instanceId": 2155726810,
       "releaseId": 1396797,
-      "title": "War = Daniel Balavoine \"Un Autre Monde\"",
+      "title": "War",
       "artist": "U2",
       "artistSort": "u2",
-      "searchText": "war = daniel balavoine \"un autre monde\" u2",
+      "searchText": "war u2",
       "year": 1983,
       "format": "VINYL",
-      "formatDetail": "Vinyl, LP, Album, Mispress, Stereo",
+      "formatDetail": "Vinyl, LP, Album, Stereo",
       "label": "Island Records",
       "catalogNumber": "811 148-1",
       "genres": [
