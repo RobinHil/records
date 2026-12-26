@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-25T11:24:36.001Z",
+  "syncedAt": "2026-12-26T10:52:31.734Z",
   "records": [
     {
       "instanceId": 2154457300,
@@ -6407,6 +6407,3426 @@
         }
       ],
       "coverFile": "2169850168-0fbd06e1.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219161297,
+      "releaseId": 38902794,
+      "title": "Glow On",
+      "artist": "Turnstile",
+      "artistSort": "turnstile",
+      "searchText": "glow on turnstile",
+      "year": 2025,
+      "format": "VINYL",
+      "formatDetail": "Vinyl, LP, Album, Repress",
+      "label": "Roadrunner Records",
+      "catalogNumber": "1-654153",
+      "genres": [
+        "Rock"
+      ],
+      "styles": [
+        "Hardcore",
+        "Alternative Rock",
+        "Post-Hardcore",
+        "Shoegaze",
+        "Indie Rock"
+      ],
+      "coverUrl": "https://i.discogs.com/gtwryIoJZsm7RRUktM5pMt4MMQMate21EoxExcCdtNk/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTAy/Nzk0LTE3OTM1NDQ2/NTAtMjUyMy5qcGVn.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/38902794",
+      "addedAt": "2026-12-25T21:04:50.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "A1",
+          "title": "Mystery",
+          "duration": ""
+        },
+        {
+          "position": "A2 ",
+          "title": "Blackout",
+          "duration": ""
+        },
+        {
+          "position": "A3",
+          "title": "Don't Play",
+          "duration": ""
+        },
+        {
+          "position": "A4",
+          "title": "Underwater Boi",
+          "duration": ""
+        },
+        {
+          "position": "A5",
+          "title": "Holiday",
+          "duration": ""
+        },
+        {
+          "position": "A6",
+          "title": "Humanoid / Shake It Up",
+          "duration": ""
+        },
+        {
+          "position": "A7",
+          "title": "Endless",
+          "duration": ""
+        },
+        {
+          "position": "B1",
+          "title": "Fly Again",
+          "duration": ""
+        },
+        {
+          "position": "B2",
+          "title": "Alien Love Call",
+          "duration": ""
+        },
+        {
+          "position": "B3",
+          "title": "Wild Wrld",
+          "duration": ""
+        },
+        {
+          "position": "B4",
+          "title": "Dance-Off",
+          "duration": ""
+        },
+        {
+          "position": "B5",
+          "title": "New Heart Design",
+          "duration": ""
+        },
+        {
+          "position": "B6",
+          "title": "T.L.C. (Turnstile Love Connection)",
+          "duration": ""
+        },
+        {
+          "position": "B7",
+          "title": "No Surprise",
+          "duration": ""
+        },
+        {
+          "position": "B8",
+          "title": "Lonely Dezires",
+          "duration": ""
+        }
+      ],
+      "coverFile": "2219161297-7c3c95b1.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219163610,
+      "releaseId": 30919365,
+      "title": "Homework",
+      "artist": "Daft Punk",
+      "artistSort": "daft punk",
+      "searchText": "homework daft punk",
+      "year": 2023,
+      "format": "VINYL",
+      "formatDetail": "Vinyl, LP, Album, Reissue, Stereo",
+      "label": "Soma Quality Recordings",
+      "catalogNumber": "0190296611926",
+      "genres": [
+        "Electronic"
+      ],
+      "styles": [
+        "House",
+        "Techno",
+        "Disco",
+        "Electro",
+        "French House"
+      ],
+      "coverUrl": "https://i.discogs.com/DS83P7wNKyhvEHY-K-GIraXvTLvxDe7cnF8kpEiRa7I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTE5/MzY1LTE3MzMwODk2/MjEtMzk2OS5qcGVn.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/30919365",
+      "addedAt": "2026-12-25T21:10:13.000Z",
+      "country": "Worldwide",
+      "tracklist": [
+        {
+          "position": "A1",
+          "title": "Daftendirekt",
+          "duration": "2:44"
+        },
+        {
+          "position": "A2",
+          "title": "WDPK 83.7 FM",
+          "duration": "0:28"
+        },
+        {
+          "position": "A3",
+          "title": "Revolution 909",
+          "duration": "5:26"
+        },
+        {
+          "position": "A4",
+          "title": "Da Funk",
+          "duration": "5:28"
+        },
+        {
+          "position": "A5",
+          "title": "Phœnix",
+          "duration": "4:55"
+        },
+        {
+          "position": "B1",
+          "title": "Fresh",
+          "duration": "4:03"
+        },
+        {
+          "position": "B2",
+          "title": "Around The World",
+          "duration": "7:07"
+        },
+        {
+          "position": "B3",
+          "title": "Rollin' & Scratchin'",
+          "duration": "7:26"
+        },
+        {
+          "position": "C1",
+          "title": "Teachers",
+          "duration": "2:52"
+        },
+        {
+          "position": "C2",
+          "title": "High Fidelity",
+          "duration": "6:00"
+        },
+        {
+          "position": "C3",
+          "title": "Rock'n Roll",
+          "duration": "7:32"
+        },
+        {
+          "position": "C4",
+          "title": "Oh Yeah",
+          "duration": "2:00"
+        },
+        {
+          "position": "D1",
+          "title": "Burnin'",
+          "duration": "6:53"
+        },
+        {
+          "position": "D2",
+          "title": "Indo Silver Club",
+          "duration": "4:32"
+        },
+        {
+          "position": "D3",
+          "title": "Alive",
+          "duration": "5:15"
+        },
+        {
+          "position": "D4",
+          "title": "Funk AD",
+          "duration": "0:50"
+        }
+      ],
+      "coverFile": "2219163610-3dac13fd.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219166029,
+      "releaseId": 24455792,
+      "title": "Alive 2007",
+      "artist": "Daft Punk",
+      "artistSort": "daft punk",
+      "searchText": "alive 2007 daft punk",
+      "year": 2022,
+      "format": "VINYL",
+      "formatDetail": "Vinyl, LP, Album, Mixed, Reissue, Repress",
+      "label": "ADA",
+      "catalogNumber": "0190296611964",
+      "genres": [
+        "Electronic"
+      ],
+      "styles": [
+        "House",
+        "French House"
+      ],
+      "coverUrl": "https://i.discogs.com/S5o-KKITGwHPKOUL7QfPRyjx0v6MCgubR04cA4ralC4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDU1/NzkyLTE2NjY1Mjcw/MjctMjEzOC5wbmc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/24455792",
+      "addedAt": "2026-12-25T21:15:49.000Z",
+      "country": "Worldwide",
+      "tracklist": [
+        {
+          "position": "A1a",
+          "title": "Robot Rock",
+          "duration": ""
+        },
+        {
+          "position": "A1b",
+          "title": "Oh Yeah",
+          "duration": ""
+        },
+        {
+          "position": "A2a",
+          "title": "Touch It",
+          "duration": ""
+        },
+        {
+          "position": "A2b",
+          "title": "Technologic",
+          "duration": ""
+        },
+        {
+          "position": "A3a",
+          "title": "Television Rules The Nation",
+          "duration": ""
+        },
+        {
+          "position": "A3b",
+          "title": "Crescendolls",
+          "duration": ""
+        },
+        {
+          "position": "B1a",
+          "title": "Too Long",
+          "duration": ""
+        },
+        {
+          "position": "B1b",
+          "title": "Steam Machine",
+          "duration": ""
+        },
+        {
+          "position": "B2a",
+          "title": "Around The World",
+          "duration": ""
+        },
+        {
+          "position": "B2b",
+          "title": "Harder Better Faster Stronger",
+          "duration": ""
+        },
+        {
+          "position": "B3a",
+          "title": "Burnin'",
+          "duration": ""
+        },
+        {
+          "position": "B3b",
+          "title": "Too Long",
+          "duration": ""
+        },
+        {
+          "position": "C1a",
+          "title": "Face To Face",
+          "duration": ""
+        },
+        {
+          "position": "C1b",
+          "title": "Short Circuit",
+          "duration": ""
+        },
+        {
+          "position": "C2a",
+          "title": "One More Time",
+          "duration": ""
+        },
+        {
+          "position": "C2b",
+          "title": "Aerodynamic",
+          "duration": ""
+        },
+        {
+          "position": "C3a",
+          "title": "Aerodynamic Beats",
+          "duration": ""
+        },
+        {
+          "position": "C3b",
+          "title": "Forget About The World",
+          "duration": ""
+        },
+        {
+          "position": "D1a",
+          "title": "Prime Time Of Your Life",
+          "duration": ""
+        },
+        {
+          "position": "D1b",
+          "title": "Brainwasher",
+          "duration": ""
+        },
+        {
+          "position": "D1c",
+          "title": "Rollin' And Scratchin'",
+          "duration": ""
+        },
+        {
+          "position": "D1d",
+          "title": "Alive",
+          "duration": ""
+        },
+        {
+          "position": "D2a",
+          "title": "Da Funk",
+          "duration": ""
+        },
+        {
+          "position": "D2b",
+          "title": "Daftendirekt",
+          "duration": ""
+        },
+        {
+          "position": "D3a",
+          "title": "Superheroes",
+          "duration": ""
+        },
+        {
+          "position": "D3b",
+          "title": "Human After All",
+          "duration": ""
+        },
+        {
+          "position": "D3c",
+          "title": "Rock'n Roll",
+          "duration": ""
+        }
+      ],
+      "coverFile": "2219166029-4b146763.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219168480,
+      "releaseId": 38489727,
+      "title": "Blood Sugar Sex Magik",
+      "artist": "Red Hot Chili Peppers",
+      "artistSort": "red hot chili peppers",
+      "searchText": "blood sugar sex magik red hot chili peppers",
+      "year": null,
+      "format": "VINYL",
+      "formatDetail": "Vinyl, LP, Album, Reissue, Remastered, Stereo",
+      "label": "Warner Records",
+      "catalogNumber": "093624954163",
+      "genres": [
+        "Rock"
+      ],
+      "styles": [
+        "Alternative Rock",
+        "Funk Metal"
+      ],
+      "coverUrl": "https://i.discogs.com/TFPityH5brF87gXWiugWXJ0MJjzxM25rKnxovdEXTeA/rs:fit/g:sm/q:90/h:562/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4NDg5/NzI3LTE3ODk5OTE0/MTUtMjM2Mi5qcGVn.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/38489727",
+      "addedAt": "2026-12-25T21:22:17.000Z",
+      "country": "Worldwide",
+      "tracklist": [
+        {
+          "position": "A1",
+          "title": "The Power Of Equality",
+          "duration": "4:03"
+        },
+        {
+          "position": "A2",
+          "title": "If You Have To Ask",
+          "duration": "3:37"
+        },
+        {
+          "position": "A3",
+          "title": "Breaking The Girl",
+          "duration": "4:55"
+        },
+        {
+          "position": "A4",
+          "title": "Funky Monks",
+          "duration": "5:23"
+        },
+        {
+          "position": "A5",
+          "title": "Suck My Kiss",
+          "duration": "3:37"
+        },
+        {
+          "position": "B1",
+          "title": "I Could Have Lied",
+          "duration": "4:04"
+        },
+        {
+          "position": "B2",
+          "title": "Mellowship Slinky In B Major",
+          "duration": "4:00"
+        },
+        {
+          "position": "B3",
+          "title": "The Righteous & The Wicked",
+          "duration": "4:55"
+        },
+        {
+          "position": "B4",
+          "title": "Give It Away",
+          "duration": "4:43"
+        },
+        {
+          "position": "C1",
+          "title": "Blood Sugar Sex Magik",
+          "duration": "4:31"
+        },
+        {
+          "position": "C2",
+          "title": "Under The Bridge",
+          "duration": "4:24"
+        },
+        {
+          "position": "C3",
+          "title": "Naked In The Rain",
+          "duration": "4:26"
+        },
+        {
+          "position": "C4",
+          "title": "Apache Rose Peacock",
+          "duration": "4:42"
+        },
+        {
+          "position": "D1",
+          "title": "The Greeting Song",
+          "duration": "3:14"
+        },
+        {
+          "position": "D2",
+          "title": "My Lovely Man",
+          "duration": "4:39"
+        },
+        {
+          "position": "D3",
+          "title": "Sir Psycho Sexy",
+          "duration": "8:17"
+        },
+        {
+          "position": "D4",
+          "title": "They're Red Hot",
+          "duration": "1:12"
+        }
+      ],
+      "coverFile": "2219168480-ef4e5fb5.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219169758,
+      "releaseId": 2950952,
+      "title": "Adrenaline",
+      "artist": "Deftones",
+      "artistSort": "deftones",
+      "searchText": "adrenaline deftones",
+      "year": 2011,
+      "format": "VINYL",
+      "formatDetail": "Vinyl, LP, Album, Reissue",
+      "label": "Maverick",
+      "catalogNumber": "9362 49578-1",
+      "genres": [
+        "Rock"
+      ],
+      "styles": [
+        "Nu Metal",
+        "Post-Hardcore",
+        "Alternative Rock"
+      ],
+      "coverUrl": "https://i.discogs.com/4BMM9LbBrJA61mGXxKHnRqYHl6ZfE7fnSc3iFKvkRHc/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NTA5/NTItMTY1OTgwOTM1/Ni05ODQzLmpwZWc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/2950952",
+      "addedAt": "2026-12-25T21:25:29.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "A1",
+          "title": "Bored",
+          "duration": "4:06"
+        },
+        {
+          "position": "A2",
+          "title": "Minus Blindfold",
+          "duration": "4:04"
+        },
+        {
+          "position": "A3",
+          "title": "One Weak",
+          "duration": "4:29"
+        },
+        {
+          "position": "A4",
+          "title": "Nosebleed",
+          "duration": "4:26"
+        },
+        {
+          "position": "A5",
+          "title": "Lifter",
+          "duration": "4:43"
+        },
+        {
+          "position": "B1",
+          "title": "Root",
+          "duration": "3:41"
+        },
+        {
+          "position": "B2",
+          "title": "7 Words",
+          "duration": "3:44"
+        },
+        {
+          "position": "B3",
+          "title": "Birthmark",
+          "duration": "4:18"
+        },
+        {
+          "position": "B4",
+          "title": "Engine No. 9",
+          "duration": "3:25"
+        },
+        {
+          "position": "B5",
+          "title": "Fireal",
+          "duration": "6:25"
+        }
+      ],
+      "coverFile": "2219169758-b8e3f654.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219173837,
+      "releaseId": 3235,
+      "title": "Homework",
+      "artist": "Daft Punk",
+      "artistSort": "daft punk",
+      "searchText": "homework daft punk",
+      "year": 1997,
+      "format": "CD",
+      "formatDetail": "CD, Album, Stereo",
+      "label": "Virgin",
+      "catalogNumber": "CDV 2821",
+      "genres": [
+        "Electronic"
+      ],
+      "styles": [
+        "House",
+        "French House",
+        "Techno",
+        "Acid",
+        "Disco",
+        "Electro"
+      ],
+      "coverUrl": "https://i.discogs.com/x-fDZkjmQOywWLNhf3vKMbDrftlfhZNc3BqhGw8FHu8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMzUt/MTYzODA0ODcwOC02/MTk3LmpwZWc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/3235",
+      "addedAt": "2026-12-25T21:36:27.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Daftendirekt",
+          "duration": "2:44"
+        },
+        {
+          "position": "2",
+          "title": "Wdpk 83.7 FM",
+          "duration": "0:28"
+        },
+        {
+          "position": "3",
+          "title": "Revolution 909",
+          "duration": "5:26"
+        },
+        {
+          "position": "4",
+          "title": "Da Funk",
+          "duration": "5:28"
+        },
+        {
+          "position": "5",
+          "title": "Phœnix",
+          "duration": "4:55"
+        },
+        {
+          "position": "6",
+          "title": "Fresh",
+          "duration": "4:03"
+        },
+        {
+          "position": "7",
+          "title": "Around The World",
+          "duration": "7:07"
+        },
+        {
+          "position": "8",
+          "title": "Rollin' & Scratchin'",
+          "duration": "7:26"
+        },
+        {
+          "position": "9",
+          "title": "Teachers",
+          "duration": "2:52"
+        },
+        {
+          "position": "10",
+          "title": "High Fidelity",
+          "duration": "6:00"
+        },
+        {
+          "position": "11",
+          "title": "Rock'n Roll",
+          "duration": "7:32"
+        },
+        {
+          "position": "12",
+          "title": "Oh Yeah",
+          "duration": "2:00"
+        },
+        {
+          "position": "13",
+          "title": "Burnin'",
+          "duration": "6:53"
+        },
+        {
+          "position": "14",
+          "title": "Indo Silver Club",
+          "duration": "4:32"
+        },
+        {
+          "position": "15",
+          "title": "Alive",
+          "duration": "5:15"
+        },
+        {
+          "position": "16",
+          "title": "Funk Ad",
+          "duration": "0:50"
+        }
+      ],
+      "coverFile": "2219173837-912a020b.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219176573,
+      "releaseId": 18763282,
+      "title": "Raise!",
+      "artist": "Earth, Wind & Fire",
+      "artistSort": "earth, wind & fire",
+      "searchText": "raise! earth, wind & fire",
+      "year": null,
+      "format": "CD",
+      "formatDetail": "CD, Album, Reissue, Repress",
+      "label": "CBS",
+      "catalogNumber": "CDCBS 32809",
+      "genres": [
+        "Funk / Soul"
+      ],
+      "styles": [
+        "Soul",
+        "Funk",
+        "Disco"
+      ],
+      "coverUrl": "https://i.discogs.com/9KB1PtzOPQZdZwc9YbY--fA57EzVXqnlXc4g7zfbCzA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzYz/MjgyLTE2MjEyNDY4/ODQtMzkwNS5qcGVn.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/18763282",
+      "addedAt": "2026-12-25T21:43:18.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Let's Groove",
+          "duration": "5:38"
+        },
+        {
+          "position": "2",
+          "title": "Lady Sun",
+          "duration": "3:39"
+        },
+        {
+          "position": "3",
+          "title": "My Love",
+          "duration": "4:35"
+        },
+        {
+          "position": "4",
+          "title": "Evolution Orange",
+          "duration": "4:41"
+        },
+        {
+          "position": "5",
+          "title": "Kalimba Tree",
+          "duration": "0:26"
+        },
+        {
+          "position": "6",
+          "title": "You Are A Winner",
+          "duration": "4:09"
+        },
+        {
+          "position": "7",
+          "title": "I've Had Enough",
+          "duration": "4:35"
+        },
+        {
+          "position": "8",
+          "title": "Wanna Be With You",
+          "duration": "4:35"
+        },
+        {
+          "position": "9",
+          "title": "The Changing Times",
+          "duration": "5:56"
+        }
+      ],
+      "coverFile": "2219176573-807253da.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219183965,
+      "releaseId": 16131534,
+      "title": "Their Satanic Majesties Request",
+      "artist": "The Rolling Stones",
+      "artistSort": "rolling stones",
+      "searchText": "their satanic majesties request the rolling stones",
+      "year": 1992,
+      "format": "CD",
+      "formatDetail": "CD, Album, Reissue, Stereo",
+      "label": "London Records",
+      "catalogNumber": "820 129-2",
+      "genres": [
+        "Rock"
+      ],
+      "styles": [
+        "Classic Rock",
+        "Psychedelic Rock"
+      ],
+      "coverUrl": "https://i.discogs.com/5-2YIuHnzpnbjhKb6XucmhFseHsAn0WW-eUVBqc-6Yw/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTMx/NTM0LTE2MDM5Njgw/ODItMTkxOC5qcGVn.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/16131534",
+      "addedAt": "2026-12-25T22:02:21.000Z",
+      "country": "UK & Europe",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Sing This All Together",
+          "duration": "3:47"
+        },
+        {
+          "position": "2",
+          "title": "Citadel",
+          "duration": "2:51"
+        },
+        {
+          "position": "3",
+          "title": "In Another Land",
+          "duration": "3:13"
+        },
+        {
+          "position": "4",
+          "title": "2,000 Man",
+          "duration": "3:07"
+        },
+        {
+          "position": "5",
+          "title": "Sing This All  Together (See What Happens)",
+          "duration": "8:34"
+        },
+        {
+          "position": "6",
+          "title": "She's A Rainbow",
+          "duration": "4:35"
+        },
+        {
+          "position": "7",
+          "title": "The Lantern",
+          "duration": "4:19"
+        },
+        {
+          "position": "8",
+          "title": "Gomper",
+          "duration": "5:07"
+        },
+        {
+          "position": "9",
+          "title": "2,000 Light Years From Home",
+          "duration": "4:44"
+        },
+        {
+          "position": "10",
+          "title": "On With The Show",
+          "duration": "3:39"
+        }
+      ],
+      "coverFile": "2219183965-cea6f41d.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219188544,
+      "releaseId": 5583339,
+      "title": "Greatest Hits I & II",
+      "artist": "Queen",
+      "artistSort": "queen",
+      "searchText": "greatest hits i & ii queen",
+      "year": 1994,
+      "format": "CD",
+      "formatDetail": "CD, Compilation, Stereo",
+      "label": "Parlophone",
+      "catalogNumber": "7243 8 31264 2 2",
+      "genres": [
+        "Electronic",
+        "Rock",
+        "Pop"
+      ],
+      "styles": [
+        "Hard Rock",
+        "Pop Rock",
+        "Synth-pop"
+      ],
+      "coverUrl": "https://i.discogs.com/JVSFh6gYmVVSFSNsfETePBdcvqPi95HOvWa3bfkh_5g/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMz/MzktMTQxNjM1NDA1/Ny0zMjg3LmpwZWc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/5583339",
+      "addedAt": "2026-12-25T22:13:39.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "1-1",
+          "title": "Bohemian Rhapsody",
+          "duration": "5:54"
+        },
+        {
+          "position": "1-2",
+          "title": "Another One Bites The Dust",
+          "duration": "3:34"
+        },
+        {
+          "position": "1-3",
+          "title": "Killer Queen",
+          "duration": "3:00"
+        },
+        {
+          "position": "1-4",
+          "title": "Fat Bottomed Girls",
+          "duration": "3:22"
+        },
+        {
+          "position": "1-5",
+          "title": "Bicycle Race",
+          "duration": "3:00"
+        },
+        {
+          "position": "1-6",
+          "title": "You're My Best Friend",
+          "duration": "2:51"
+        },
+        {
+          "position": "1-7",
+          "title": "Don't Stop Me Now",
+          "duration": "3:30"
+        },
+        {
+          "position": "1-8",
+          "title": "Save Me",
+          "duration": "3:48"
+        },
+        {
+          "position": "1-9",
+          "title": "Crazy Little Thing Called Love",
+          "duration": "2:42"
+        },
+        {
+          "position": "1-10",
+          "title": "Somebody To Love",
+          "duration": "4:53"
+        },
+        {
+          "position": "1-11",
+          "title": "Now I'm Here",
+          "duration": "4:13"
+        },
+        {
+          "position": "1-12",
+          "title": "Good Old-Fashioned Lover Boy",
+          "duration": "2:54"
+        },
+        {
+          "position": "1-13",
+          "title": "Play The Game",
+          "duration": "3:29"
+        },
+        {
+          "position": "1-14",
+          "title": "Flash",
+          "duration": "2:48"
+        },
+        {
+          "position": "1-15",
+          "title": "Seven Seas Of Rhye",
+          "duration": "2:47"
+        },
+        {
+          "position": "1-16",
+          "title": "We Will Rock You",
+          "duration": "2:00"
+        },
+        {
+          "position": "1-17",
+          "title": "We Are The Champions",
+          "duration": "3:00"
+        },
+        {
+          "position": "2-1",
+          "title": "A Kind Of Magic",
+          "duration": "4:20"
+        },
+        {
+          "position": "2-2",
+          "title": "Under Pressure",
+          "duration": "3:54"
+        },
+        {
+          "position": "2-3",
+          "title": "Radio Ga Ga",
+          "duration": "5:41"
+        },
+        {
+          "position": "2-4",
+          "title": "I Want It All",
+          "duration": "3:59"
+        },
+        {
+          "position": "2-5",
+          "title": "I Want To Break Free",
+          "duration": "4:16"
+        },
+        {
+          "position": "2-6",
+          "title": "Innuendo",
+          "duration": "6:25"
+        },
+        {
+          "position": "2-7",
+          "title": "It's A Hard Life",
+          "duration": "4:07"
+        },
+        {
+          "position": "2-8",
+          "title": "Breakthru",
+          "duration": "4:07"
+        },
+        {
+          "position": "2-9",
+          "title": "Who Wants To Live Forever",
+          "duration": "4:55"
+        },
+        {
+          "position": "2-10",
+          "title": "Headlong",
+          "duration": "4:31"
+        },
+        {
+          "position": "2-11",
+          "title": "The Miracle",
+          "duration": "4:52"
+        },
+        {
+          "position": "2-12",
+          "title": "I'm Going Slightly Mad",
+          "duration": "4:05"
+        },
+        {
+          "position": "2-13",
+          "title": "The Invisible Man",
+          "duration": "3:56"
+        },
+        {
+          "position": "2-14",
+          "title": "Hammer To Fall",
+          "duration": "3:38"
+        },
+        {
+          "position": "2-15",
+          "title": "Friends Will Be Friends",
+          "duration": "4:06"
+        },
+        {
+          "position": "2-16",
+          "title": "The Show Must Go On",
+          "duration": "4:21"
+        },
+        {
+          "position": "2-17",
+          "title": "One Vision",
+          "duration": "4:02"
+        }
+      ],
+      "coverFile": "2219188544-8c6b8d65.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219189586,
+      "releaseId": 33654168,
+      "title": "The Tarantino Connection",
+      "artist": "Various",
+      "artistSort": "various",
+      "searchText": "the tarantino connection various",
+      "year": 1996,
+      "format": "CD",
+      "formatDetail": "CD, Compilation",
+      "label": "MCA Records",
+      "catalogNumber": "MCD 80325",
+      "genres": [
+        "Rock",
+        "Non-Music"
+      ],
+      "styles": [
+        "Folk Rock",
+        "Rock & Roll",
+        "Pop Rock",
+        "Country Rock",
+        "Rockabilly",
+        "Interview"
+      ],
+      "coverUrl": "https://i.discogs.com/tvDQDeRSFKTo39A1LSNDNcFsSlOmQt27i374TZdQA7o/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjU0/MTY4LTE3NDQyNzYz/ODMtNjAzMS5qcGVn.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/33654168",
+      "addedAt": "2026-12-25T22:16:14.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Interview (Spoken Word)",
+          "duration": "1:50"
+        },
+        {
+          "position": "2",
+          "title": "Misirlou",
+          "duration": "2:16"
+        },
+        {
+          "position": "3",
+          "title": "Dark Night",
+          "duration": "3:51"
+        },
+        {
+          "position": "4",
+          "title": "Little Green Bag",
+          "duration": "3:18"
+        },
+        {
+          "position": "5",
+          "title": "Graceland",
+          "duration": "3:26"
+        },
+        {
+          "position": "6",
+          "title": "Girl, You'll Be A Woman Soon",
+          "duration": "3:12"
+        },
+        {
+          "position": "7",
+          "title": "Waiting For The Miracle",
+          "duration": "7:43"
+        },
+        {
+          "position": "8",
+          "title": "A Little Bitty Tear",
+          "duration": "2:06"
+        },
+        {
+          "position": "9",
+          "title": "Interview (Spoken Word)",
+          "duration": "0:57"
+        },
+        {
+          "position": "10",
+          "title": "Stuck In The Middle With You",
+          "duration": "3:18"
+        },
+        {
+          "position": "11",
+          "title": "You Never Can Tell",
+          "duration": "2:42"
+        },
+        {
+          "position": "12",
+          "title": "Love Is (The Tender Trap)",
+          "duration": "2:37"
+        },
+        {
+          "position": "13",
+          "title": "Sweet Jane",
+          "duration": "3:36"
+        },
+        {
+          "position": "14",
+          "title": "Six Blade Knife",
+          "duration": "4:10"
+        },
+        {
+          "position": "15",
+          "title": "Foolish Heart",
+          "duration": "3:35"
+        },
+        {
+          "position": "16",
+          "title": "Vertigogo",
+          "duration": "2:34"
+        }
+      ],
+      "coverFile": "2219189586-4945eb88.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219190560,
+      "releaseId": 10965156,
+      "title": "From Langley Park To Memphis",
+      "artist": "Prefab Sprout",
+      "artistSort": "prefab sprout",
+      "searchText": "from langley park to memphis prefab sprout",
+      "year": null,
+      "format": "CD",
+      "formatDetail": "CD, Album, Reissue",
+      "label": "Columbia",
+      "catalogNumber": "460124 2",
+      "genres": [
+        "Rock"
+      ],
+      "styles": [
+        "Pop Rock"
+      ],
+      "coverUrl": "https://i.discogs.com/OU54w1VSvifRvx3iINhEfzKV170wba3T9qYMr8efPII/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTY1/MTU2LTE1MDczNzIy/MzAtNjA1MC5qcGVn.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/10965156",
+      "addedAt": "2026-12-25T22:18:32.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "The King Of Rock 'N' Roll",
+          "duration": "4:22"
+        },
+        {
+          "position": "2",
+          "title": "Cars And Girls",
+          "duration": "4:25"
+        },
+        {
+          "position": "3",
+          "title": "I Remember That",
+          "duration": "4:14"
+        },
+        {
+          "position": "4",
+          "title": "Enchanted",
+          "duration": "3:47"
+        },
+        {
+          "position": "5",
+          "title": "Nightingales",
+          "duration": "5:53"
+        },
+        {
+          "position": "6",
+          "title": "Hey Manhattan!",
+          "duration": "4:45"
+        },
+        {
+          "position": "7",
+          "title": "Knock On Wood",
+          "duration": "4:16"
+        },
+        {
+          "position": "8",
+          "title": "The Golden Calf",
+          "duration": "5:06"
+        },
+        {
+          "position": "9",
+          "title": "Nancy (Let Your Hair Down For Me)",
+          "duration": "4:02"
+        },
+        {
+          "position": "10",
+          "title": "The Venus Of The Soup Kitchen",
+          "duration": "4:29"
+        }
+      ],
+      "coverFile": "2219190560-f28fc568.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219192015,
+      "releaseId": 13386839,
+      "title": "Crache Ton Venin",
+      "artist": "Téléphone",
+      "artistSort": "téléphone",
+      "searchText": "crache ton venin téléphone",
+      "year": 1987,
+      "format": "CD",
+      "formatDetail": "CD, Album, Reissue",
+      "label": "EMI France",
+      "catalogNumber": "1598872",
+      "genres": [
+        "Rock"
+      ],
+      "styles": [
+        "Pop Rock"
+      ],
+      "coverUrl": "https://i.discogs.com/QL8CETMJyzFhNW6hc6-O2lu5kuIOAn1jGFMRO5yj8F0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzg2/ODM5LTE1OTQ4MzUx/NDktOTYwOS5qcGVn.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/13386839",
+      "addedAt": "2026-12-25T22:21:57.000Z",
+      "country": "France",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Crache Ton Venin",
+          "duration": "5:00"
+        },
+        {
+          "position": "2",
+          "title": "Fait Divers",
+          "duration": "3:15"
+        },
+        {
+          "position": "3",
+          "title": "J'Suis Parti De Chez Mes Parents",
+          "duration": "2:40"
+        },
+        {
+          "position": "4",
+          "title": "Facile",
+          "duration": "3:12"
+        },
+        {
+          "position": "5",
+          "title": "La Bombe Humaine",
+          "duration": "4:20"
+        },
+        {
+          "position": "6",
+          "title": "J'Sais Pas Quoi Faire",
+          "duration": "3:35"
+        },
+        {
+          "position": "7",
+          "title": "Ne Me Regarde Pas",
+          "duration": "3:06"
+        },
+        {
+          "position": "8",
+          "title": "Regarde-Moi",
+          "duration": "2:27"
+        },
+        {
+          "position": "9",
+          "title": "Un Peu De Ton Amour",
+          "duration": "2:37"
+        },
+        {
+          "position": "10",
+          "title": "Tu Vas Me Manquer",
+          "duration": "5:50"
+        }
+      ],
+      "coverFile": "2219192015-c6ed7d4f.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219192658,
+      "releaseId": 11835412,
+      "title": "Dure Limite",
+      "artist": "Téléphone",
+      "artistSort": "téléphone",
+      "searchText": "dure limite téléphone",
+      "year": null,
+      "format": "CD",
+      "formatDetail": "CD, Album, Reissue",
+      "label": "Virgin",
+      "catalogNumber": "869802",
+      "genres": [
+        "Rock"
+      ],
+      "styles": [],
+      "coverUrl": "https://i.discogs.com/LgPc5E-R-JVG0dwC1Lf8qwIW_2eVOxG_knFHs-c848o/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODM1/NDEyLTE1MjMxOTQ2/NzctOTYzNy5qcGVn.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/11835412",
+      "addedAt": "2026-12-25T22:23:42.000Z",
+      "country": "France",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Dure Limite",
+          "duration": ""
+        },
+        {
+          "position": "2",
+          "title": "Ca (C'Est Vraiment Toi)",
+          "duration": ""
+        },
+        {
+          "position": "3",
+          "title": "Jour Contre Jour",
+          "duration": ""
+        },
+        {
+          "position": "4",
+          "title": "Ex-Robin Des Bois",
+          "duration": ""
+        },
+        {
+          "position": "5",
+          "title": "Le Chat",
+          "duration": ""
+        },
+        {
+          "position": "6",
+          "title": "Serrez",
+          "duration": ""
+        },
+        {
+          "position": "7",
+          "title": "Le Temps",
+          "duration": ""
+        },
+        {
+          "position": "8",
+          "title": "Cendrillon",
+          "duration": ""
+        },
+        {
+          "position": "9",
+          "title": "Juste Un Autre Genre",
+          "duration": ""
+        },
+        {
+          "position": "10",
+          "title": "Ce Soir Est Ce Soir",
+          "duration": ""
+        }
+      ],
+      "coverFile": "2219192658-75ee6618.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219194084,
+      "releaseId": 2263035,
+      "title": "Divine Madness",
+      "artist": "Madness",
+      "artistSort": "madness",
+      "searchText": "divine madness madness",
+      "year": 1992,
+      "format": "CD",
+      "formatDetail": "CD, Album, Compilation, Reissue, Stereo",
+      "label": "Virgin",
+      "catalogNumber": "CDV 2692",
+      "genres": [
+        "Rock"
+      ],
+      "styles": [
+        "Ska",
+        "Pop Rock"
+      ],
+      "coverUrl": "https://i.discogs.com/l97B3rtQMxxJzgknjxa1Z-9wfBjJg22v6uTnQSiUGuE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjMw/MzUtMTM4OTk5NjAw/Ni00Nzg1LmpwZWc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/2263035",
+      "addedAt": "2026-12-25T22:27:31.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "The Prince",
+          "duration": "3:19"
+        },
+        {
+          "position": "2",
+          "title": "One Step Beyond",
+          "duration": "2:17"
+        },
+        {
+          "position": "3",
+          "title": "My Girl",
+          "duration": "2:44"
+        },
+        {
+          "position": "4",
+          "title": "Night Boat To Cairo",
+          "duration": "3:30"
+        },
+        {
+          "position": "5",
+          "title": "Baggy Trousers",
+          "duration": "2:45"
+        },
+        {
+          "position": "6",
+          "title": "Embarrassment",
+          "duration": "3:10"
+        },
+        {
+          "position": "7",
+          "title": "The Return Of The Los Palmas 7",
+          "duration": "2:01"
+        },
+        {
+          "position": "8",
+          "title": "Grey Day",
+          "duration": "3:39"
+        },
+        {
+          "position": "9",
+          "title": "Shut Up",
+          "duration": "4:05"
+        },
+        {
+          "position": "10",
+          "title": "It Must Be Love",
+          "duration": "3:17"
+        },
+        {
+          "position": "11",
+          "title": "Cardiac Arrest",
+          "duration": "2:51"
+        },
+        {
+          "position": "12",
+          "title": "House Of Fun",
+          "duration": "2:49"
+        },
+        {
+          "position": "13",
+          "title": "Driving In My Car",
+          "duration": "3:17"
+        },
+        {
+          "position": "14",
+          "title": "Our House",
+          "duration": "3:21"
+        },
+        {
+          "position": "15",
+          "title": "Tomorrow's Just Another Day",
+          "duration": "3:10"
+        },
+        {
+          "position": "16",
+          "title": "Wings Of A Dove",
+          "duration": "3:01"
+        },
+        {
+          "position": "17",
+          "title": "The Sun And The Rain",
+          "duration": "3:30"
+        },
+        {
+          "position": "18",
+          "title": "Michael Caine",
+          "duration": "3:39"
+        },
+        {
+          "position": "19",
+          "title": "One Better Day",
+          "duration": "4:06"
+        },
+        {
+          "position": "20",
+          "title": "Yesterday's Men",
+          "duration": "4:08"
+        },
+        {
+          "position": "21",
+          "title": "Uncle Sam",
+          "duration": "3:06"
+        },
+        {
+          "position": "22",
+          "title": "(Waiting For The) Ghost Train",
+          "duration": "3:45"
+        }
+      ],
+      "coverFile": "2219194084-3491eec2.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219195182,
+      "releaseId": 24536714,
+      "title": "Queen II",
+      "artist": "Queen",
+      "artistSort": "queen",
+      "searchText": "queen ii queen",
+      "year": 1986,
+      "format": "CD",
+      "formatDetail": "CD, Album, Reissue",
+      "label": "EMI",
+      "catalogNumber": "CDP 7 46205 2",
+      "genres": [
+        "Rock"
+      ],
+      "styles": [
+        "Glam",
+        "Hard Rock",
+        "Prog Rock",
+        "Classic Rock"
+      ],
+      "coverUrl": "https://i.discogs.com/3dJVD2h_MXonxnnRy_NAdZWKAqoF9EDARBFuC0BQbH0/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTM2/NzE0LTE2NjMzNjA0/MTUtMTcwNi5qcGVn.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/24536714",
+      "addedAt": "2026-12-25T22:30:24.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Procession",
+          "duration": "1:12"
+        },
+        {
+          "position": "2",
+          "title": "Father To Son",
+          "duration": "6:12"
+        },
+        {
+          "position": "3",
+          "title": "White Queen (As It Began)",
+          "duration": "4:33"
+        },
+        {
+          "position": "4",
+          "title": "Some Day One Day",
+          "duration": "4:21"
+        },
+        {
+          "position": "5",
+          "title": "The Loser In The End",
+          "duration": "4:01"
+        },
+        {
+          "position": "6",
+          "title": "Ogre Battle",
+          "duration": "4:08"
+        },
+        {
+          "position": "7",
+          "title": "The Fairy Feller's Master Stroke",
+          "duration": "2:39"
+        },
+        {
+          "position": "8",
+          "title": "Nevermore",
+          "duration": "1:17"
+        },
+        {
+          "position": "9",
+          "title": "The March Of The Black Queen",
+          "duration": "6:03"
+        },
+        {
+          "position": "10",
+          "title": "Funny How Love Is",
+          "duration": "3:14"
+        },
+        {
+          "position": "11",
+          "title": "Seven Seas Of Rhye",
+          "duration": "2:48"
+        }
+      ],
+      "coverFile": "2219195182-6c937b03.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219196440,
+      "releaseId": 24925988,
+      "title": "Changesbowie",
+      "artist": "David Bowie",
+      "artistSort": "david bowie",
+      "searchText": "changesbowie david bowie",
+      "year": 1990,
+      "format": "CD",
+      "formatDetail": "CD, Compilation, Remastered",
+      "label": "EMI",
+      "catalogNumber": "CDP 79 4180 2",
+      "genres": [
+        "Electronic",
+        "Rock",
+        "Pop"
+      ],
+      "styles": [
+        "Experimental",
+        "Glam"
+      ],
+      "coverUrl": "https://i.discogs.com/w6AvNmmthOINQ4j3ELqI_C6ITpMn-W_APxh3MtIlTiQ/rs:fit/g:sm/q:90/h:578/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0OTI1/OTg4LTE2NjY1OTYy/NjgtNzMxOC5qcGVn.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/24925988",
+      "addedAt": "2026-12-25T22:33:51.000Z",
+      "country": "UK & Europe",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Space Oddity",
+          "duration": "5:17"
+        },
+        {
+          "position": "2",
+          "title": "John, I'm Only Dancing",
+          "duration": "2:48"
+        },
+        {
+          "position": "3",
+          "title": "Changes",
+          "duration": "3:38"
+        },
+        {
+          "position": "4",
+          "title": "Ziggy Stardust",
+          "duration": "3:13"
+        },
+        {
+          "position": "5",
+          "title": "Suffragette City",
+          "duration": "3:26"
+        },
+        {
+          "position": "6",
+          "title": "Jean Genie",
+          "duration": "4:08"
+        },
+        {
+          "position": "7",
+          "title": "Diamond Dogs",
+          "duration": "6:06"
+        },
+        {
+          "position": "8",
+          "title": "Rebel Rebel",
+          "duration": "4:31"
+        },
+        {
+          "position": "9",
+          "title": "Young Americans",
+          "duration": "5:14"
+        },
+        {
+          "position": "10",
+          "title": "Fame '90 (Remix)",
+          "duration": "3:40"
+        },
+        {
+          "position": "11",
+          "title": "Golden Years",
+          "duration": "4:01"
+        },
+        {
+          "position": "12",
+          "title": "Heroes",
+          "duration": "3:38"
+        },
+        {
+          "position": "13",
+          "title": "Ashes To Ashes",
+          "duration": "4:25"
+        },
+        {
+          "position": "14",
+          "title": "Fashion",
+          "duration": "4:49"
+        },
+        {
+          "position": "15",
+          "title": "Let's Dance",
+          "duration": "4:10"
+        },
+        {
+          "position": "16",
+          "title": "China Girl",
+          "duration": "4:17"
+        },
+        {
+          "position": "17",
+          "title": "Modern Love",
+          "duration": "3:59"
+        },
+        {
+          "position": "18",
+          "title": "Blue Jean",
+          "duration": "3:10"
+        }
+      ],
+      "coverFile": "2219196440-715f85eb.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219197968,
+      "releaseId": 9230949,
+      "title": "Back In Black",
+      "artist": "AC/DC",
+      "artistSort": "ac/dc",
+      "searchText": "back in black ac/dc",
+      "year": null,
+      "format": "CD",
+      "formatDetail": "CD, Album, Reissue, Repress",
+      "label": "Atlantic",
+      "catalogNumber": "7567-81472-2",
+      "genres": [
+        "Rock"
+      ],
+      "styles": [
+        "Hard Rock"
+      ],
+      "coverUrl": "https://i.discogs.com/SFtnnPRS1DNUNR9SNCI44qAozm897WTCegeaSry0_nc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMzA5/NDktMTQ3NzA2MTgz/MS04NTUxLmpwZWc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/9230949",
+      "addedAt": "2026-12-25T22:38:03.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Hells Bells",
+          "duration": "5:09"
+        },
+        {
+          "position": "2",
+          "title": "Shoot To Thrill",
+          "duration": "5:14"
+        },
+        {
+          "position": "3",
+          "title": "What Do You Do For Money Honey",
+          "duration": "3:33"
+        },
+        {
+          "position": "4",
+          "title": "Given The Dog A Bone",
+          "duration": "3:30"
+        },
+        {
+          "position": "5",
+          "title": "Let Me Put My Love Into You",
+          "duration": "4:12"
+        },
+        {
+          "position": "6",
+          "title": "Back In Black",
+          "duration": "4:13"
+        },
+        {
+          "position": "7",
+          "title": "You Shook Me All Night Long",
+          "duration": "3:28"
+        },
+        {
+          "position": "8",
+          "title": "Have A Drink On Me",
+          "duration": "3:57"
+        },
+        {
+          "position": "9",
+          "title": "Shake A Leg",
+          "duration": "4:03"
+        },
+        {
+          "position": "10",
+          "title": "Rock And Roll Ain't Noise Pollution",
+          "duration": "4:12"
+        }
+      ],
+      "coverFile": "2219197968-0d271d46.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219198551,
+      "releaseId": 1484350,
+      "title": "Tout Eddy",
+      "artist": "Eddy Mitchell",
+      "artistSort": "eddy mitchell",
+      "searchText": "tout eddy eddy mitchell",
+      "year": 1995,
+      "format": "CD",
+      "formatDetail": "CD, Compilation, Remastered",
+      "label": "Polydor",
+      "catalogNumber": "527 171-2",
+      "genres": [
+        "Pop"
+      ],
+      "styles": [
+        "Chanson"
+      ],
+      "coverUrl": "https://i.discogs.com/Yi6y8Lo3OQvHZyd1fXPhdWJd8pC9vRy8736vOmdQXZk/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODQz/NTAtMTYyNzYyMzYz/OS05MTYzLmpwZWc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/1484350",
+      "addedAt": "2026-12-25T22:39:38.000Z",
+      "country": "France",
+      "tracklist": [
+        {
+          "position": "1-01",
+          "title": "Toujours Un Coin Qui Me Rappelle",
+          "duration": "3:21"
+        },
+        {
+          "position": "1-02",
+          "title": "Fauché",
+          "duration": "2:52"
+        },
+        {
+          "position": "1-03",
+          "title": "J'Avais Deux AMis",
+          "duration": "3:22"
+        },
+        {
+          "position": "1-04",
+          "title": "Si Tu N'Étais Pas Mon Frère",
+          "duration": "2:28"
+        },
+        {
+          "position": "1-05",
+          "title": "Et Si Il N'En Reste Qu'Un",
+          "duration": "3:10"
+        },
+        {
+          "position": "1-06",
+          "title": "J'Ai Oublié De L'Oublier",
+          "duration": "3:02"
+        },
+        {
+          "position": "1-07",
+          "title": "De La Musique",
+          "duration": "2:30"
+        },
+        {
+          "position": "1-08",
+          "title": "Société Anonyme",
+          "duration": "2:32"
+        },
+        {
+          "position": "1-09",
+          "title": "L'Épopée Du Rock",
+          "duration": "3:10"
+        },
+        {
+          "position": "1-10",
+          "title": "Bye Bye Prêcheur",
+          "duration": "2:38"
+        },
+        {
+          "position": "1-11",
+          "title": "Alice",
+          "duration": "2:43"
+        },
+        {
+          "position": "1-12",
+          "title": "Je N'Aime Que Toi",
+          "duration": "2:26"
+        },
+        {
+          "position": "1-13",
+          "title": "C'Est Un Rocker",
+          "duration": "3:25"
+        },
+        {
+          "position": "1-14",
+          "title": "A Crédit Et En Stéréo",
+          "duration": "3:10"
+        },
+        {
+          "position": "1-15",
+          "title": "La Fille Du Motel",
+          "duration": "2:56"
+        },
+        {
+          "position": "1-16",
+          "title": "Pas De Boogie Woogie",
+          "duration": "3:42"
+        },
+        {
+          "position": "1-17",
+          "title": "Sur La Route De Memphis",
+          "duration": "2:54"
+        },
+        {
+          "position": "1-18",
+          "title": "Je Vais Craquer Bientôt (Live)",
+          "duration": "2:36"
+        },
+        {
+          "position": "1-19",
+          "title": "Be Bop A Lula (Live)",
+          "duration": "4:04"
+        },
+        {
+          "position": "2-01",
+          "title": "La Dernière Séance",
+          "duration": "3:34"
+        },
+        {
+          "position": "2-02",
+          "title": "Et La Voix D'Elvis",
+          "duration": "2:32"
+        },
+        {
+          "position": "2-03",
+          "title": "Il Ne Rentre Pas Ce Soir",
+          "duration": "2:54"
+        },
+        {
+          "position": "2-04",
+          "title": "Tu Peux Préparer Le Café Noir",
+          "duration": "3:17"
+        },
+        {
+          "position": "2-05",
+          "title": "Happy Birthday Rock'n'Roll",
+          "duration": "3:56"
+        },
+        {
+          "position": "2-06",
+          "title": "Y'A Rien Qui Remplace Un Amour",
+          "duration": "3:27"
+        },
+        {
+          "position": "2-07",
+          "title": "Couleur Menthe À L'Eau",
+          "duration": "3:28"
+        },
+        {
+          "position": "2-08",
+          "title": "J'Vous Dérange",
+          "duration": "3:03"
+        },
+        {
+          "position": "2-09",
+          "title": "Pauvre Baby Doll",
+          "duration": "3:42"
+        },
+        {
+          "position": "2-10",
+          "title": "Le Cimetière Des Éléphants",
+          "duration": "4:05"
+        },
+        {
+          "position": "2-11",
+          "title": "Nashville Ou Belleville ?",
+          "duration": "3:16"
+        },
+        {
+          "position": "2-12",
+          "title": "Comme Quand J'Étais Môme",
+          "duration": "3:55"
+        },
+        {
+          "position": "2-13",
+          "title": "Manque De Toi",
+          "duration": "4:14"
+        },
+        {
+          "position": "2-14",
+          "title": "La Peau D'Une Autre",
+          "duration": "3:31"
+        },
+        {
+          "position": "2-15",
+          "title": "M'Man",
+          "duration": "3:57"
+        },
+        {
+          "position": "2-16",
+          "title": "Under The Rainbow",
+          "duration": "4:14"
+        },
+        {
+          "position": "2-17",
+          "title": "Lèche-bottes Blues",
+          "duration": "4:19"
+        },
+        {
+          "position": "2-18",
+          "title": "Dix-Huit Ans Demain",
+          "duration": "5:08"
+        },
+        {
+          "position": "2-19",
+          "title": "Rio Grande",
+          "duration": "4:52"
+        }
+      ],
+      "coverFile": "2219198551-e2a65fce.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219198865,
+      "releaseId": 4235131,
+      "title": "Le Fabuleux Destin D'Amélie Poulain",
+      "artist": "Yann Tiersen",
+      "artistSort": "yann tiersen",
+      "searchText": "le fabuleux destin d'amélie poulain yann tiersen",
+      "year": 2001,
+      "format": "CD",
+      "formatDetail": "CD, Album",
+      "label": "Labels",
+      "catalogNumber": "7243 8108052 8",
+      "genres": [
+        "Pop",
+        "Classical",
+        "Stage & Screen"
+      ],
+      "styles": [
+        "Soundtrack",
+        "Chanson",
+        "Neo-Classical"
+      ],
+      "coverUrl": "https://i.discogs.com/f5c1IMGB2qsMuXo-IcN9e6NTAQ3yfdCEPfrdfRxUpPk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMzUx/MzEtMTQwNTQ1MTg2/Ni00OTU2LmpwZWc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/4235131",
+      "addedAt": "2026-12-25T22:40:32.000Z",
+      "country": "France",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "J'Y Suis Jamais Allé",
+          "duration": "1:34"
+        },
+        {
+          "position": "2",
+          "title": "Les Jours Tristes (Instrumental)",
+          "duration": "3:03"
+        },
+        {
+          "position": "3",
+          "title": "La Valse D'Amélie",
+          "duration": "2:15"
+        },
+        {
+          "position": "4",
+          "title": "Comptine D'Un Autre Été : L'Après Midi",
+          "duration": "2:20"
+        },
+        {
+          "position": "5",
+          "title": "La Noyée",
+          "duration": "2:03"
+        },
+        {
+          "position": "6",
+          "title": "L'Autre Valse D'Amélie",
+          "duration": "1:33"
+        },
+        {
+          "position": "7",
+          "title": "Guilty",
+          "duration": "3:13"
+        },
+        {
+          "position": "8",
+          "title": "A Quai",
+          "duration": "3:32"
+        },
+        {
+          "position": "9",
+          "title": "Le Moulin",
+          "duration": "4:27"
+        },
+        {
+          "position": "10",
+          "title": "Pas Si Simple",
+          "duration": "1:52"
+        },
+        {
+          "position": "11",
+          "title": "La Valse D'Amélie (Version Orchestre)",
+          "duration": "2:00"
+        },
+        {
+          "position": "12",
+          "title": "La Valse Des Vieux Os",
+          "duration": "2:20"
+        },
+        {
+          "position": "13",
+          "title": "La Dispute",
+          "duration": "4:15"
+        },
+        {
+          "position": "14",
+          "title": "Si Tu N'Étais Pas Là (Fréhel)",
+          "duration": "3:29"
+        },
+        {
+          "position": "15",
+          "title": "Soir De Fête",
+          "duration": "2:55"
+        },
+        {
+          "position": "16",
+          "title": "La Redécouverte",
+          "duration": "1:13"
+        },
+        {
+          "position": "17",
+          "title": "Sur Le Fil",
+          "duration": "4:23"
+        },
+        {
+          "position": "18",
+          "title": "Le Banquet",
+          "duration": "1:31"
+        },
+        {
+          "position": "19",
+          "title": "La Valse D'Amélie (Version Piano)",
+          "duration": "2:38"
+        },
+        {
+          "position": "20",
+          "title": "La Valse Des Monstres",
+          "duration": "3:39"
+        },
+        {
+          "position": "21",
+          "title": "L'Autre Valse D'Amélie (Version Quatuor À Cordes Et Piano)",
+          "duration": "1:41"
+        },
+        {
+          "position": "22",
+          "title": "Les Deux Pianos",
+          "duration": "1:58"
+        },
+        {
+          "position": "23",
+          "title": "Comptine D'Un Autre Été : La Démarche",
+          "duration": "2:01"
+        },
+        {
+          "position": "24",
+          "title": "La Maison",
+          "duration": "2:04"
+        }
+      ],
+      "coverFile": "2219198865-d2a938e9.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219199472,
+      "releaseId": 19647100,
+      "title": "Blind Melon",
+      "artist": "Blind Melon",
+      "artistSort": "blind melon",
+      "searchText": "blind melon blind melon",
+      "year": 1992,
+      "format": "CD",
+      "formatDetail": "CD, Album",
+      "label": "Capitol Records",
+      "catalogNumber": "CDP 0777 7 96585 2 7",
+      "genres": [
+        "Rock"
+      ],
+      "styles": [
+        "Alternative Rock"
+      ],
+      "coverUrl": "https://i.discogs.com/YGLbo1xFbgXO7FL-usFX6L0qOTz0kC5IjaudZgMnhmY/rs:fit/g:sm/q:90/h:600/w:576/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjQ3/MTAwLTE2Mjc0MTIz/MzAtOTgwMC5qcGVn.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/19647100",
+      "addedAt": "2026-12-25T22:42:16.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Soak The Sin",
+          "duration": "4:00"
+        },
+        {
+          "position": "2",
+          "title": "Tones Of Home",
+          "duration": "4:26"
+        },
+        {
+          "position": "3",
+          "title": "I Wonder",
+          "duration": "5:32"
+        },
+        {
+          "position": "4",
+          "title": "Paper Scratcher",
+          "duration": "3:13"
+        },
+        {
+          "position": "5",
+          "title": "Dear Ol' Dad",
+          "duration": "3:01"
+        },
+        {
+          "position": "6",
+          "title": "Change",
+          "duration": "3:41"
+        },
+        {
+          "position": "7",
+          "title": "No Rain",
+          "duration": "3:37"
+        },
+        {
+          "position": "8",
+          "title": "Deserted",
+          "duration": "4:20"
+        },
+        {
+          "position": "9",
+          "title": "Sleepyhouse",
+          "duration": "4:28"
+        },
+        {
+          "position": "10",
+          "title": "Holyman",
+          "duration": "4:47"
+        },
+        {
+          "position": "11",
+          "title": "Seed To A Tree",
+          "duration": "3:29"
+        },
+        {
+          "position": "12",
+          "title": "Drive",
+          "duration": "4:40"
+        },
+        {
+          "position": "13",
+          "title": "Time",
+          "duration": "6:02"
+        }
+      ],
+      "coverFile": "2219199472-cf189d31.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219199944,
+      "releaseId": 7336200,
+      "title": "Sex Machine: The Very Best Of James Brown",
+      "artist": "James Brown",
+      "artistSort": "james brown",
+      "searchText": "sex machine: the very best of james brown james brown",
+      "year": null,
+      "format": "CD",
+      "formatDetail": "CD, Compilation",
+      "label": "Polydor",
+      "catalogNumber": "845 828-2",
+      "genres": [
+        "Funk / Soul"
+      ],
+      "styles": [
+        "Rhythm & Blues",
+        "Funk",
+        "Soul"
+      ],
+      "coverUrl": "https://i.discogs.com/yLM0Hd41PS_6d4-3C6J8FpxGfpkiGYkHqy7rwm8JQ5I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMzYy/MDAtMTQzOTMyODYy/OC05OTE1LmpwZWc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/7336200",
+      "addedAt": "2026-12-25T22:43:42.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Please Please Please",
+          "duration": ""
+        },
+        {
+          "position": "2",
+          "title": "Think",
+          "duration": ""
+        },
+        {
+          "position": "3",
+          "title": "Night Train",
+          "duration": ""
+        },
+        {
+          "position": "4",
+          "title": "Out Of Sight",
+          "duration": ""
+        },
+        {
+          "position": "5",
+          "title": "Papa's Got A Brand New Bag Pt.1",
+          "duration": ""
+        },
+        {
+          "position": "6",
+          "title": "I Got You (I Feel Good)",
+          "duration": ""
+        },
+        {
+          "position": "7",
+          "title": "It's A Man's Man's Man's World",
+          "duration": ""
+        },
+        {
+          "position": "8",
+          "title": "Cold Sweat",
+          "duration": ""
+        },
+        {
+          "position": "9",
+          "title": "Say It Loud, I'm Black And I'm Proud Pt.1",
+          "duration": ""
+        },
+        {
+          "position": "10",
+          "title": "Get Up (I Feel Like Being A) Sex Machine",
+          "duration": ""
+        },
+        {
+          "position": "11",
+          "title": "Hey America",
+          "duration": ""
+        },
+        {
+          "position": "12",
+          "title": "Make It Funky Pt.1",
+          "duration": ""
+        },
+        {
+          "position": "13",
+          "title": "I'm A Greedy Man Pt.1",
+          "duration": ""
+        },
+        {
+          "position": "14",
+          "title": "Get On The Good Foot",
+          "duration": ""
+        },
+        {
+          "position": "15",
+          "title": "Get Up Offa That Thing",
+          "duration": ""
+        },
+        {
+          "position": "16",
+          "title": "It's Too Funky In Here",
+          "duration": ""
+        },
+        {
+          "position": "17",
+          "title": "Living In America",
+          "duration": ""
+        },
+        {
+          "position": "18",
+          "title": "I'm Real",
+          "duration": ""
+        },
+        {
+          "position": "19",
+          "title": "Hot Pants Pt.1",
+          "duration": ""
+        },
+        {
+          "position": "20",
+          "title": "Soul Power (Live)",
+          "duration": ""
+        }
+      ],
+      "coverFile": "2219199944-a0e3c3ed.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219200220,
+      "releaseId": 1520908,
+      "title": "The Essential",
+      "artist": "Jean-Michel Jarre",
+      "artistSort": "jean-michel jarre",
+      "searchText": "the essential jean-michel jarre",
+      "year": 1993,
+      "format": "CD",
+      "formatDetail": "CD, Compilation, Promo, Reissue, Stereo",
+      "label": "Disques Dreyfus",
+      "catalogNumber": "JMJ 0393",
+      "genres": [
+        "Electronic"
+      ],
+      "styles": [
+        "Synth-pop",
+        "Ambient"
+      ],
+      "coverUrl": "https://i.discogs.com/Nyq_GMlgD9IQho2AOKzaqnK0EfsvQVpJsjWj6VVt50U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MjA5/MDgtMTU2NTg2MzU3/My01MTE2LmpwZWc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/1520908",
+      "addedAt": "2026-12-25T22:44:33.000Z",
+      "country": "France",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Oxygène 4",
+          "duration": "3:50"
+        },
+        {
+          "position": "2",
+          "title": "Equinoxe 5",
+          "duration": "3:50"
+        },
+        {
+          "position": "3",
+          "title": "Oxygène 2",
+          "duration": "3:14"
+        },
+        {
+          "position": "4",
+          "title": "Les Chants Magnetiques 2",
+          "duration": "3:57"
+        },
+        {
+          "position": "5",
+          "title": "Orient Express",
+          "duration": "4:12"
+        },
+        {
+          "position": "6",
+          "title": "Les Chants Magnetiques 1",
+          "duration": "3:04"
+        },
+        {
+          "position": "7",
+          "title": "Jonques De Pecheurs Au Crepuscule",
+          "duration": "3:22"
+        },
+        {
+          "position": "8",
+          "title": "Souvenir De Chine",
+          "duration": "3:59"
+        },
+        {
+          "position": "9",
+          "title": "Equinoxe 4",
+          "duration": "3:39"
+        },
+        {
+          "position": "10",
+          "title": "Oxygène 6",
+          "duration": "4:28"
+        },
+        {
+          "position": "11",
+          "title": "Les Chants Magnetiques 4",
+          "duration": "3:05"
+        },
+        {
+          "position": "12",
+          "title": "Equinoxe 3",
+          "duration": "2:43"
+        },
+        {
+          "position": "13",
+          "title": "Zoolookologie",
+          "duration": "3:40"
+        },
+        {
+          "position": "14",
+          "title": "Les Chants Magnetiques 5",
+          "duration": "3:30"
+        }
+      ],
+      "coverFile": "2219200220-50bfb9cc.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219201640,
+      "releaseId": 5276916,
+      "title": "Footloose (Original Motion Picture Soundtrack)",
+      "artist": "Various",
+      "artistSort": "various",
+      "searchText": "footloose (original motion picture soundtrack) various",
+      "year": null,
+      "format": "CD",
+      "formatDetail": "CD, Album, Compilation, Reissue, Stereo",
+      "label": "CBS",
+      "catalogNumber": "CDCBS 70246",
+      "genres": [
+        "Rock",
+        "Funk / Soul",
+        "Pop",
+        "Stage & Screen"
+      ],
+      "styles": [
+        "Soundtrack",
+        "Synth-pop",
+        "Pop Rock",
+        "Dance-pop"
+      ],
+      "coverUrl": "https://i.discogs.com/gfkArGH3BAgdnbJ_yaIe7i-lpVAKwnrsue8CSEamErY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNzY5/MTYtMTYxNjQ0ODc1/OS05NzIzLmpwZWc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/5276916",
+      "addedAt": "2026-12-25T22:48:20.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Footloose",
+          "duration": "3:46"
+        },
+        {
+          "position": "2",
+          "title": "Let's Hear It For The Boy",
+          "duration": "4:20"
+        },
+        {
+          "position": "3",
+          "title": "Almost Paradise (Love Theme From Footloose)",
+          "duration": "3:50"
+        },
+        {
+          "position": "4",
+          "title": "Holding Out For A Hero",
+          "duration": "5:50"
+        },
+        {
+          "position": "5",
+          "title": "Dancing In The Sheets",
+          "duration": "4:03"
+        },
+        {
+          "position": "6",
+          "title": "I'm Free (Heaven Helps The Man)",
+          "duration": "3:46"
+        },
+        {
+          "position": "7",
+          "title": "Somebody's Eyes",
+          "duration": "3:33"
+        },
+        {
+          "position": "8",
+          "title": "The Girl Gets Around",
+          "duration": "3:22"
+        },
+        {
+          "position": "9",
+          "title": "Never",
+          "duration": "3:45"
+        }
+      ],
+      "coverFile": "2219201640-aa88009a.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219202199,
+      "releaseId": 1437591,
+      "title": "Live Acoustic",
+      "artist": "Astonvilla",
+      "artistSort": "astonvilla",
+      "searchText": "live acoustic astonvilla",
+      "year": 2001,
+      "format": "CD",
+      "formatDetail": "CD, Album",
+      "label": "Naïve",
+      "catalogNumber": "NV 38813",
+      "genres": [
+        "Rock",
+        "Pop"
+      ],
+      "styles": [
+        "Alternative Rock",
+        "Acoustic",
+        "Chanson",
+        "Ballad"
+      ],
+      "coverUrl": "https://i.discogs.com/CYcJ5vgFXiltkqECxYdPCMjYPSj31SPRPBndxA_uYCQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mzc1/OTEtMTM2MzQyNjQz/My0zNDM5LmpwZWc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/1437591",
+      "addedAt": "2026-12-25T22:49:59.000Z",
+      "country": "France",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Eteignez Vos Portables",
+          "duration": "0:24"
+        },
+        {
+          "position": "2",
+          "title": "Raisonne",
+          "duration": "6:01"
+        },
+        {
+          "position": "3",
+          "title": "Commun Coma",
+          "duration": "4:01"
+        },
+        {
+          "position": "4",
+          "title": "I Won't Let You Go",
+          "duration": "2:57"
+        },
+        {
+          "position": "5",
+          "title": "Peu Importe",
+          "duration": "4:37"
+        },
+        {
+          "position": "6",
+          "title": "L'âge D'or",
+          "duration": "4:19"
+        },
+        {
+          "position": "7",
+          "title": "Bonne Nouvelle",
+          "duration": "3:57"
+        },
+        {
+          "position": "8",
+          "title": "Longtemps Déjà",
+          "duration": "4:14"
+        },
+        {
+          "position": "9",
+          "title": "Les Codes",
+          "duration": "4:35"
+        },
+        {
+          "position": "10",
+          "title": "Garbina",
+          "duration": "0:43"
+        },
+        {
+          "position": "11",
+          "title": "Si Les Anges",
+          "duration": "6:06"
+        },
+        {
+          "position": "12",
+          "title": "Message Terminé",
+          "duration": "6:25"
+        },
+        {
+          "position": "13",
+          "title": "All Apologies",
+          "duration": "3:37"
+        },
+        {
+          "position": "14",
+          "title": "J'en Rêve",
+          "duration": "6:13"
+        },
+        {
+          "position": "15",
+          "title": "Raisonne Remix",
+          "duration": "3:48"
+        }
+      ],
+      "coverFile": "2219202199-f42c557f.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219202898,
+      "releaseId": 13363648,
+      "title": "Repression",
+      "artist": "Trust",
+      "artistSort": "trust",
+      "searchText": "repression trust",
+      "year": null,
+      "format": "CD",
+      "formatDetail": "CD, Album, Reissue",
+      "label": "Epic",
+      "catalogNumber": "EPC 473573 2",
+      "genres": [
+        "Rock"
+      ],
+      "styles": [
+        "Hard Rock",
+        "Heavy Metal"
+      ],
+      "coverUrl": "https://i.discogs.com/_VlU6NFzHC9QZPMiKWvesnk3ZL1zXYTt6gj9n5NM60g/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzYz/NjQ4LTE1NTI4MTA1/NjgtODY2Ni5qcGVn.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/13363648",
+      "addedAt": "2026-12-25T22:51:53.000Z",
+      "country": "France",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Antisocial",
+          "duration": "5:09"
+        },
+        {
+          "position": "2",
+          "title": "Monsieur Comédie",
+          "duration": "3:25"
+        },
+        {
+          "position": "3",
+          "title": "Instinct De Mort",
+          "duration": "3:46"
+        },
+        {
+          "position": "4",
+          "title": "Au Nom De La Race",
+          "duration": "3:24"
+        },
+        {
+          "position": "5",
+          "title": "Passe",
+          "duration": "3:43"
+        },
+        {
+          "position": "6",
+          "title": "Fatalité",
+          "duration": "2:54"
+        },
+        {
+          "position": "7",
+          "title": "Saumur",
+          "duration": "5:52"
+        },
+        {
+          "position": "8",
+          "title": "Le Mitard",
+          "duration": "5:12"
+        },
+        {
+          "position": "9",
+          "title": "Sors Tes Griffes",
+          "duration": "4:11"
+        },
+        {
+          "position": "10",
+          "title": "Les Sectes",
+          "duration": "2:43"
+        }
+      ],
+      "coverFile": "2219202898-32c16fbb.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219203258,
+      "releaseId": 7742383,
+      "title": "Bleu Blanc Vert",
+      "artist": "Jean Louis Aubert",
+      "artistSort": "jean louis aubert",
+      "searchText": "bleu blanc vert jean louis aubert",
+      "year": null,
+      "format": "CD",
+      "formatDetail": "CD, Album, Reissue",
+      "label": "Virgin",
+      "catalogNumber": "868242",
+      "genres": [
+        "Pop"
+      ],
+      "styles": [
+        "Chanson"
+      ],
+      "coverUrl": "https://i.discogs.com/wRYRb5P-a3Zmc_kt1AigfJP3dZfQUS3tJrl5lRkce_U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NDIz/ODMtMTQ0Nzg1MjE4/NS02ODU3LmpwZWc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/7742383",
+      "addedAt": "2026-12-25T22:52:50.000Z",
+      "country": "France",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Locataire",
+          "duration": "5:17"
+        },
+        {
+          "position": "2",
+          "title": "Voilà C'Est Fini",
+          "duration": "5:03"
+        },
+        {
+          "position": "3",
+          "title": "Univers",
+          "duration": "3:49"
+        },
+        {
+          "position": "4",
+          "title": "Étrange",
+          "duration": "4:41"
+        },
+        {
+          "position": "5",
+          "title": "Le Bout Du Rouleau",
+          "duration": "4:07"
+        },
+        {
+          "position": "6",
+          "title": "On Peut S'Aimer",
+          "duration": "5:38"
+        },
+        {
+          "position": "7",
+          "title": "Sid'Aventure",
+          "duration": "4:59"
+        },
+        {
+          "position": "8",
+          "title": "Le Grand Saut",
+          "duration": "5:01"
+        },
+        {
+          "position": "9",
+          "title": "Ils Cassent Le Monde",
+          "duration": "4:11"
+        },
+        {
+          "position": "10",
+          "title": "Alternative",
+          "duration": "5:45"
+        },
+        {
+          "position": "11",
+          "title": "Polka'til Pouik + Musika Maya",
+          "duration": "0:44"
+        },
+        {
+          "position": "12",
+          "title": "Attentat",
+          "duration": "5:39"
+        },
+        {
+          "position": "13",
+          "title": "Le Long De L'Eau",
+          "duration": "3:23"
+        },
+        {
+          "position": "14",
+          "title": "Je N'Veux Pas Te Faire Mal",
+          "duration": "4:37"
+        },
+        {
+          "position": "15",
+          "title": "Ex Rat Terrestre",
+          "duration": "6:12"
+        }
+      ],
+      "coverFile": "2219203258-c483d5f8.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219203612,
+      "releaseId": 15118514,
+      "title": "Plâtre Et Ciment !",
+      "artist": "Jean-Louis Aubert'n'Ko",
+      "artistSort": "jean-louis aubert'n'ko",
+      "searchText": "plâtre et ciment ! jean-louis aubert'n'ko",
+      "year": null,
+      "format": "CD",
+      "formatDetail": "CD, Album, Reissue",
+      "label": "Virgin",
+      "catalogNumber": "868252",
+      "genres": [
+        "Rock",
+        "Pop"
+      ],
+      "styles": [
+        "Chanson",
+        "Classic Rock"
+      ],
+      "coverUrl": "https://i.discogs.com/Pji3tNBPZVPleSuqA_rXe_BfHPIjsgAC-5LiqExdY_w/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTE4/NTE0LTE1ODY5MDUx/NDAtMzk5Mi5qcGVn.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/15118514",
+      "addedAt": "2026-12-25T22:53:51.000Z",
+      "country": "France",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Plâtre Et Ciment",
+          "duration": "5:08"
+        },
+        {
+          "position": "2",
+          "title": "Les Plages",
+          "duration": "4:14"
+        },
+        {
+          "position": "3",
+          "title": "L'Horizon",
+          "duration": "5:21"
+        },
+        {
+          "position": "4",
+          "title": "Compromis",
+          "duration": "4:06"
+        },
+        {
+          "position": "5",
+          "title": "Les Gens Disent Que",
+          "duration": "4:42"
+        },
+        {
+          "position": "6",
+          "title": "Quand Paris S'Éteint",
+          "duration": "4:00"
+        },
+        {
+          "position": "7",
+          "title": "Chaque Pas",
+          "duration": "3:52"
+        },
+        {
+          "position": "8",
+          "title": "J'Adore Tellement",
+          "duration": "3:39"
+        },
+        {
+          "position": "9",
+          "title": "Tel Est L'Amour (Mon Amour)",
+          "duration": "7:36"
+        },
+        {
+          "position": "10",
+          "title": "Juste Une Illusion",
+          "duration": "4:50"
+        },
+        {
+          "position": "11",
+          "title": "Oui Et Non",
+          "duration": "3:00"
+        }
+      ],
+      "coverFile": "2219203612-66ca61a9.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219203953,
+      "releaseId": 4049754,
+      "title": "Love In A Black Dimension",
+      "artist": "Jestofunk",
+      "artistSort": "jestofunk",
+      "searchText": "love in a black dimension jestofunk",
+      "year": 1995,
+      "format": "CD",
+      "formatDetail": "CD, Album",
+      "label": "Rec In Pause",
+      "catalogNumber": "DAN 480654 2",
+      "genres": [
+        "Electronic",
+        "Funk / Soul"
+      ],
+      "styles": [
+        "Deep House",
+        "Jazzdance"
+      ],
+      "coverUrl": "https://i.discogs.com/UgWa60uhoH__-r4rclDB-UFdtvbLbUWnpaiCx9dgj3M/rs:fit/g:sm/q:90/h:212/w:238/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNDk3/NTQtMTM1MzU2NDM4/MS02MDg5LmpwZWc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/4049754",
+      "addedAt": "2026-12-25T22:54:49.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Intro",
+          "duration": ""
+        },
+        {
+          "position": "2",
+          "title": "Can We Live",
+          "duration": ""
+        },
+        {
+          "position": "3",
+          "title": "Fluid",
+          "duration": ""
+        },
+        {
+          "position": "4",
+          "title": "Find Your State Of Mind",
+          "duration": ""
+        },
+        {
+          "position": "5",
+          "title": "Say It Again",
+          "duration": ""
+        },
+        {
+          "position": "6",
+          "title": "Straight To You",
+          "duration": ""
+        },
+        {
+          "position": "7",
+          "title": "Fly Love Song",
+          "duration": ""
+        },
+        {
+          "position": "8",
+          "title": "For Your Precious Love",
+          "duration": ""
+        },
+        {
+          "position": "9",
+          "title": "Moai Message",
+          "duration": ""
+        },
+        {
+          "position": "10",
+          "title": "The Ghetto",
+          "duration": ""
+        },
+        {
+          "position": "11",
+          "title": "Dance To The Music",
+          "duration": ""
+        },
+        {
+          "position": "12",
+          "title": "I'm Gonna Love You",
+          "duration": ""
+        },
+        {
+          "position": "13",
+          "title": "Theme From JFK",
+          "duration": ""
+        }
+      ],
+      "coverFile": "2219203953-10021d63.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219204443,
+      "releaseId": 6702917,
+      "title": "Quand On N'a Que L'amour",
+      "artist": "Jacques Brel",
+      "artistSort": "jacques brel",
+      "searchText": "quand on n'a que l'amour jacques brel",
+      "year": 1996,
+      "format": "CD",
+      "formatDetail": "CD, Compilation",
+      "label": "Barclay",
+      "catalogNumber": "531 711-2",
+      "genres": [
+        "Pop"
+      ],
+      "styles": [
+        "Chanson"
+      ],
+      "coverUrl": "https://i.discogs.com/dumViQ7Pat4MKRQ6KMn0oOZyuCuc-whfIrk52esP4Os/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MDI5/MTctMTQyNDk2MTE4/NS01NTIwLmpwZWc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/6702917",
+      "addedAt": "2026-12-25T22:56:13.000Z",
+      "country": "France",
+      "tracklist": [
+        {
+          "position": "1-1",
+          "title": "Quand On N'a Que L'amour",
+          "duration": "2:35"
+        },
+        {
+          "position": "1-2",
+          "title": "Grand Jacques (C'est Trop Facile)",
+          "duration": "1:50"
+        },
+        {
+          "position": "1-3",
+          "title": "La Valse À Mille Temps",
+          "duration": "3:52"
+        },
+        {
+          "position": "1-4",
+          "title": "Ne Me Quitte Pas",
+          "duration": "4:10"
+        },
+        {
+          "position": "1-5",
+          "title": "Les Flamandes",
+          "duration": "2:35"
+        },
+        {
+          "position": "1-6",
+          "title": "Le Plat Pays",
+          "duration": "2:44"
+        },
+        {
+          "position": "1-7",
+          "title": "Isabelle",
+          "duration": "3:14"
+        },
+        {
+          "position": "1-8",
+          "title": "Je Ne Sais Pas",
+          "duration": "3:11"
+        },
+        {
+          "position": "1-9",
+          "title": "L'ivrogne",
+          "duration": "4:08"
+        },
+        {
+          "position": "1-10",
+          "title": "Les Biches",
+          "duration": "5:03"
+        },
+        {
+          "position": "1-11",
+          "title": "Rosa",
+          "duration": "2:44"
+        },
+        {
+          "position": "1-12",
+          "title": "Les Bourgeois",
+          "duration": "2:52"
+        },
+        {
+          "position": "1-13",
+          "title": "Madeleine",
+          "duration": "2:42"
+        },
+        {
+          "position": "1-14",
+          "title": "Bruxelles",
+          "duration": "3:00"
+        },
+        {
+          "position": "1-15",
+          "title": "Les Bigotes",
+          "duration": "2:44"
+        },
+        {
+          "position": "1-16",
+          "title": "Les Bonbons",
+          "duration": "3:32"
+        },
+        {
+          "position": "1-17",
+          "title": "Les Bonbons 67",
+          "duration": "2:59"
+        },
+        {
+          "position": "1-18",
+          "title": "Jef",
+          "duration": "3:35"
+        },
+        {
+          "position": "2-1",
+          "title": "Mathilde",
+          "duration": "2:38"
+        },
+        {
+          "position": "2-2",
+          "title": "Les Vieux",
+          "duration": "4:07"
+        },
+        {
+          "position": "2-3",
+          "title": "Au Suivant",
+          "duration": "3:08"
+        },
+        {
+          "position": "2-4",
+          "title": "Fernand",
+          "duration": "5:15"
+        },
+        {
+          "position": "2-5",
+          "title": "La Chanson De Jacky",
+          "duration": "3:26"
+        },
+        {
+          "position": "2-6",
+          "title": "Ces Gens-là",
+          "duration": "4:42"
+        },
+        {
+          "position": "2-7",
+          "title": "Mon Enfance",
+          "duration": "5:40"
+        },
+        {
+          "position": "2-8",
+          "title": "La Chanson Des Vieux Amants",
+          "duration": "4:31"
+        },
+        {
+          "position": "2-9",
+          "title": "Vesoul",
+          "duration": "3:08"
+        },
+        {
+          "position": "2-10",
+          "title": "J'arrive",
+          "duration": "4:45"
+        },
+        {
+          "position": "2-11",
+          "title": "Les Cœurs Tendres",
+          "duration": "3:31"
+        },
+        {
+          "position": "2-12",
+          "title": "L'enfance",
+          "duration": "2:56"
+        },
+        {
+          "position": "2-13",
+          "title": "Le Moribond",
+          "duration": "3:22"
+        },
+        {
+          "position": "2-14",
+          "title": "Le Dernier Repas",
+          "duration": "3:27"
+        },
+        {
+          "position": "2-15",
+          "title": "La Quête",
+          "duration": "2:39"
+        },
+        {
+          "position": "2-16",
+          "title": "Amsterdam",
+          "duration": "3:20"
+        },
+        {
+          "position": "2-17",
+          "title": "Orly",
+          "duration": "4:22"
+        },
+        {
+          "position": "2-18",
+          "title": "La Ville S'endormait",
+          "duration": "4:38"
+        },
+        {
+          "position": "2-19",
+          "title": "Les Marquises",
+          "duration": "3:52"
+        }
+      ],
+      "coverFile": "2219204443-aa9f97ba.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219204967,
+      "releaseId": 10280349,
+      "title": "Cut The Crap",
+      "artist": "The Clash",
+      "artistSort": "clash",
+      "searchText": "cut the crap the clash",
+      "year": null,
+      "format": "CD",
+      "formatDetail": "CD, Album, Reissue, Stereo",
+      "label": "CBS",
+      "catalogNumber": "465110 2",
+      "genres": [
+        "Rock"
+      ],
+      "styles": [
+        "Punk"
+      ],
+      "coverUrl": "https://i.discogs.com/dDZdFuxRpkPyB0H7nLWL82_x_ygERbRHgJuhKLLy-7o/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMjgw/MzQ5LTE0OTQ1OTc5/MjctNjExMC5qcGVn.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/10280349",
+      "addedAt": "2026-12-25T22:57:52.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Dictator",
+          "duration": "3:00"
+        },
+        {
+          "position": "2",
+          "title": "Dirty Punk",
+          "duration": "3:10"
+        },
+        {
+          "position": "3",
+          "title": "We Are The Clash",
+          "duration": "3:01"
+        },
+        {
+          "position": "4",
+          "title": "Are You Red..Y",
+          "duration": "3:01"
+        },
+        {
+          "position": "5",
+          "title": "Cool Under Heat",
+          "duration": "3:21"
+        },
+        {
+          "position": "6",
+          "title": "Movers And Shakers",
+          "duration": "3:01"
+        },
+        {
+          "position": "7",
+          "title": "This Is England",
+          "duration": "3:50"
+        },
+        {
+          "position": "8",
+          "title": "Three Card Trick",
+          "duration": "3:09"
+        },
+        {
+          "position": "9",
+          "title": "Play To Win",
+          "duration": "3:07"
+        },
+        {
+          "position": "10",
+          "title": "Fingerpoppin'",
+          "duration": "3:25"
+        },
+        {
+          "position": "11",
+          "title": "North And South",
+          "duration": "3:32"
+        },
+        {
+          "position": "12",
+          "title": "Life Is Wild",
+          "duration": "2:38"
+        }
+      ],
+      "coverFile": "2219204967-5295cf58.jpg",
+      "archivedAt": null
+    },
+    {
+      "instanceId": 2219205975,
+      "releaseId": 7189420,
+      "title": "No Need To Argue",
+      "artist": "The Cranberries",
+      "artistSort": "cranberries",
+      "searchText": "no need to argue the cranberries",
+      "year": 1994,
+      "format": "CD",
+      "formatDetail": "CD, Album",
+      "label": "Island Records",
+      "catalogNumber": "CID 8029",
+      "genres": [
+        "Rock"
+      ],
+      "styles": [
+        "Alternative Rock",
+        "Pop Rock"
+      ],
+      "coverUrl": "https://i.discogs.com/E0kSvlyBIIlv8WCsmJYnK1HAIqmU2nBoAmYjhVMxuhQ/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxODk0/MjAtMTQ3NTEyMTcz/OS05MzA1LmpwZWc.jpeg",
+      "discogsUrl": "https://www.discogs.com/release/7189420",
+      "addedAt": "2026-12-25T23:00:52.000Z",
+      "country": "Europe",
+      "tracklist": [
+        {
+          "position": "1",
+          "title": "Ode To My Family",
+          "duration": "4:30"
+        },
+        {
+          "position": "2",
+          "title": "I Can't Be With You",
+          "duration": "3:07"
+        },
+        {
+          "position": "3",
+          "title": "Twenty One",
+          "duration": "3:08"
+        },
+        {
+          "position": "4",
+          "title": "Zombie",
+          "duration": "5:06"
+        },
+        {
+          "position": "5",
+          "title": "Empty",
+          "duration": "3:26"
+        },
+        {
+          "position": "6",
+          "title": "Everything I Said",
+          "duration": "3:53"
+        },
+        {
+          "position": "7",
+          "title": "The Icicle Melts",
+          "duration": "2:54"
+        },
+        {
+          "position": "8",
+          "title": "Disappointment",
+          "duration": "4:14"
+        },
+        {
+          "position": "9",
+          "title": "Ridiculous Thoughts",
+          "duration": "4:31"
+        },
+        {
+          "position": "10",
+          "title": "Dreaming My Dreams",
+          "duration": "3:37"
+        },
+        {
+          "position": "11",
+          "title": "Yeat's Grave",
+          "duration": "2:59"
+        },
+        {
+          "position": "12",
+          "title": "Daffodil Lament",
+          "duration": "6:09"
+        },
+        {
+          "position": "13",
+          "title": "No Need To Argue",
+          "duration": "2:56"
+        }
+      ],
+      "coverFile": "2219205975-08b53f11.jpg",
       "archivedAt": null
     }
   ]
